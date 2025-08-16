@@ -1,0 +1,83 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: hsl(34, 89%, 74%);
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; 
+    border-radius: 10px;
+}
+@font-face {
+    font-family: 'young-serif' ;
+    src: url(assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: 'outfit';
+    src: url(assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+.main {
+    display: block;
+    position: relative;
+    width: 650px;
+    height: auto;
+    margin: auto;
+    top: 100px;
+    padding: 20px;
+    border-radius: 10px ;
+    background-color: white;
+}
+h1 {
+    font-family: 'outfit', sans-serif;
+    line-height: 60px;
+}
+.preparation {
+    display: block;
+    position: relative;
+    width: 500px;
+    background-color: hsl(332, 66%, 77%);
+    margin-top: 20px;
+    padding: 0px 0 20px 30px ;
+    border-radius: 10px;
+    font-family: 'young-serif', sans-serif;
+}
+.ingredients {
+    margin-left: 20px;
+    font-family: 'young-serif', sans-serif;
+    padding-bottom: 20px;
+}
+.title {
+    color: hsl(14, 45%, 36%);
+}
+.Instructions {
+    margin-left: 20px;
+    font-family: 'young-serif', sans-serif;
+    padding-bottom: 20px;
+}
+.brown::marker {
+    color: hsl(14, 45%, 36%) ;
+}
+.Nutrition p {
+    padding-bottom: 20px;
+}
+table {
+  border-collapse: collapse;
+  width: 500px;
+}
+
+td {
+    border-bottom: 1px solid ;
+    text-align: center;
+    padding: 10px ;
+}
+
+th {
+border-bottom: 1px solid hsl(14, 45%, 36%);
+  text-align: center;          
+  width: 120px;
+  padding: 10px;
+}
